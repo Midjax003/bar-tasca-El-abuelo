@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "Rlgv4jDznJXQcwXUWAU9_"
+uri = "file://artifacts/casa-el-abuelo/public/hero.png"
+type = "image"
+title = "Rustic Spanish bar counter"
+
+[[generated]]
+id = "7tC60IOF5VuZnJk1fZh_J"
+uri = "file://artifacts/casa-el-abuelo/public/about.png"
+type = "image"
+title = "Cozy tapas bar interior"
+
+[[generated]]
+id = "x-NN4G_o0FU9S_srVb1jG"
+uri = "file://artifacts/casa-el-abuelo/public/gallery-1.png"
+type = "image"
+title = "Croquetas and jamon ibérico"
+
+[[generated]]
+id = "eOlWliu-BsDS4-IuLhfmL"
+uri = "file://artifacts/casa-el-abuelo/public/gallery-2.png"
+type = "image"
+title = "Wine glasses on bar"
+
+[[generated]]
+id = "k-MLdv3PPBVqqY-nHI1rx"
+uri = "file://artifacts/casa-el-abuelo/public/gallery-3.png"
+type = "image"
+title = "Tortilla de patatas"
