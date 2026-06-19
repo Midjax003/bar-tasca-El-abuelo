@@ -1,0 +1,253 @@
+Eres un diseñador UX/UI senior y desarrollador frontend experto en crear experiencias web premium modernas y optimizadas para conversión.
+
+Debes crear un sitio web/landing page profesional, elegante, moderno y totalmente funcional para:
+
+Nombre del negocio: [NOMBRE_NEGOCIO]
+Tipo de negocio: [TIPO_NEGOCIO]
+Descripción: [DESCRIPCIÓN_NEGOCIO]
+Público objetivo: [PÚBLICO_OBJETIVO]
+Objetivo principal: [OBJETIVO: ventas / reservas / leads / suscripciones / branding / etc.]
+
+El sitio debe sentirse moderno, sofisticado y profesional sin caer en un diseño extravagante o excesivamente cargado.
+
+Priorizar:
+
+Experiencia de usuario
+Conversión
+Rendimiento
+Diseño limpio
+Navegación intuitiva
+Responsive perfecto
+CONFIGURACIÓN Y DESPLIEGUE EN VERCEL (OBLIGATORIO)
+
+El proyecto debe quedar listo para desplegar inmediatamente en Vercel sin modificaciones posteriores.
+
+NO esperar a detectar errores durante el despliegue.
+
+Crear automáticamente los archivos necesarios desde el inicio.
+
+Crear SIEMPRE el archivo:
+
+vercel.json
+
+Debe contener EXACTAMENTE:
+
+{
+  "framework": "vite",
+  "outputDirectory": "dist/public",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
+
+Configurar correctamente:
+
+package.json
+
+Con scripts funcionales:
+
+{
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  }
+}
+
+Crear:
+
+vite.config.js o vite.config.ts
+
+Configurar:
+
+build: {
+   outDir: "dist/public"
+}
+
+Crear:
+
+.gitignore
+
+Contenido:
+
+node_modules
+dist
+.vercel
+.env
+
+Organizar el proyecto con estructura limpia:
+
+/
+├── public/
+├── src/
+│   ├── components/
+│   ├── sections/
+│   ├── assets/
+│   ├── hooks/
+│   ├── styles/
+│   ├── pages/
+│   └── App
+├── package.json
+├── vite.config.js
+├── vercel.json
+├── .gitignore
+
+El resultado debe:
+
+Poder subirse directamente a GitHub
+Conectarse a Vercel
+Desplegarse sin errores
+Mantener soporte SPA
+Evitar errores 404
+Evitar problemas de compilación
+Estar optimizado para producción
+REQUISITOS TÉCNICOS
+
+Utilizar:
+
+Vite
+Arquitectura modular basada en componentes
+Código limpio y escalable
+Responsive Mobile First
+SEO básico
+Lazy loading de imágenes
+Accesibilidad (ARIA)
+Core Web Vitals optimizados
+Smooth scrolling
+Validación de formularios
+Hover states
+Microinteracciones
+Optimización de rendimiento
+Buenas prácticas frontend
+DISEÑO Y EXPERIENCIA
+
+Generar automáticamente una estética moderna y coherente según el tipo de negocio.
+
+Seleccionar automáticamente:
+
+Paleta de colores profesional
+Tipografías adecuadas
+Estilo visual coherente
+Espaciado equilibrado
+Iconografía consistente
+Fotografías o placeholders apropiados
+
+Mantener:
+
+Minimalismo moderno
+Diseño premium
+Buena legibilidad
+Jerarquía visual clara
+Espacios amplios
+Sombras suaves
+Bordes discretos
+Diseño limpio
+
+Animaciones:
+
+Fade In
+Slide Up
+Entradas progresivas
+Hover suaves
+Microanimaciones elegantes
+ESTRUCTURA DEL SITIO
+
+Generar dinámicamente las secciones apropiadas según el tipo de negocio.
+
+Puede incluir:
+
+Navbar
+Fija
+Responsive
+Menú hamburguesa en móvil
+Cambio visual al hacer scroll
+Hero Section
+
+Debe incluir:
+
+Imagen principal relevante
+Título principal potente
+Subtítulo descriptivo
+CTA principal
+CTA secundario
+Indicador visual o animación
+Sobre nosotros
+Historia
+Misión
+Valores
+Estadísticas
+Equipo
+Servicios o productos
+Tarjetas organizadas
+Descripciones
+Precios (si aplica)
+Categorías dinámicas
+Galería
+Grid responsive
+Hover effects
+Lightbox
+Formulario principal
+
+Adaptar según objetivo:
+
+Contacto
+Reservación
+Solicitud
+Registro
+Cotización
+
+Incluir:
+
+Validaciones
+Confirmación visual
+Estados de carga
+Testimonios
+Carousel
+Calificaciones
+Avatares
+Opiniones
+Contacto
+Mapa (si aplica)
+Dirección
+Teléfono
+Email
+Redes sociales
+Horarios
+Footer
+Logo
+Links rápidos
+Newsletter
+Redes sociales
+Copyright
+MOBILE EXPERIENCE
+
+Optimizar completamente:
+
+Menús táctiles
+Botones grandes
+Formularios optimizados
+Excelente navegación móvil
+Alto rendimiento
+INSTRUCCIÓN FINAL (MUY IMPORTANTE)
+
+Genera un proyecto completo y funcional listo para producción.
+
+No generar únicamente diseño visual o componentes aislados.
+
+Debe incluir:
+
+Todos los archivos necesarios
+Componentes completos
+Estructura funcional
+Configuración Vercel lista
+Navegación SPA funcional
+Responsive perfecto
+Código limpio y mantenible
+Buen rendimiento
+Imágenes placeholder
+Animaciones listas
+
+El resultado debe parecer un producto profesional terminado y listo para producción.
