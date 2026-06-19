@@ -33,7 +33,7 @@ export function Carta() {
         {isLoading ? (
           <div className="space-y-8">
             <div className="flex justify-center gap-3">
-              {[1,2,3,4,5].map(i => <Skeleton key={i} className="h-9 w-24 rounded-none" />)}
+              {[1,2,3,4,5].map(i => <Skeleton key={i} className="h-9 w-24 rounded-lg" />)}
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-10">
               {Array.from({length: 8}).map((_, i) => (

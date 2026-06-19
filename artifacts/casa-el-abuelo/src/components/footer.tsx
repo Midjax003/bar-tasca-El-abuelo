@@ -74,7 +74,7 @@ export function Footer() {
               onClick={() => {
                 document.getElementById("reservas")?.scrollIntoView({ behavior: "smooth" });
               }}
-              className="inline-flex items-center gap-2 border border-primary/50 text-primary hover:bg-primary hover:text-white transition-all duration-300 px-5 py-2.5 text-sm font-medium rounded-sm"
+              className="inline-flex items-center gap-2 border border-primary/50 text-primary hover:bg-primary hover:text-white transition-all duration-300 px-5 py-2.5 text-sm font-medium rounded-lg"
             >
               Reservar mesa
             </button>

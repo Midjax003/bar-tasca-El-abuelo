@@ -23,7 +23,7 @@ export function Gallery() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: idx * 0.2 }}
-              className="group relative overflow-hidden aspect-square"
+              className="group relative overflow-hidden aspect-square rounded-2xl"
             >
               <img 
                 src={img.src} 

@@ -41,7 +41,7 @@ export function Hero() {
           >
             <Button 
               size="lg" 
-              className="text-lg px-8 py-6 rounded-none font-serif hover:bg-white hover:text-black transition-all duration-300"
+              className="text-lg px-8 py-6 rounded-xl font-serif hover:bg-white hover:text-black transition-all duration-300"
               onClick={scrollToReservations}
             >
               Reserva tu mesa
